@@ -8,7 +8,7 @@ Analizar el comportamiento, perfil demográfico y patrones de consumo de los cli
 * **`usage`:** Registros transaccionales de actividad de los clientes (`user_id`, `date`, `type`, `duration`, `length`).
 
 ## 🛠️ Etapas del Análisis Realizadas
-1. **Limpieza y Preprocesamiento de Datos:** Conversión de formatos de fecha (`datetime`), tratamiento de valores atípicos/faltantes disfrazados (`-999`, `"?"`, fechas futuras) y diagnóstico de nulos estructurales (MAR).
+1. **Limpieza y Preprocesamiento de Datos:** Conversión de formatos de fecha, tratamiento de valores atípicos/faltantes disfrazados (`-999`, `"?"`, fechas futuras) y diagnóstico de nulos estructurales (MAR).
 2. **Ingeniería de Características y Agregación:** Consolidación de métricas de uso por usuario (cantidad de mensajes, cantidad de llamadas y minutos totales) e integración en la tabla maestra `user_profile`.
 3. **Análisis Exploratorio (EDA) y Detección de Outliers:** Estadísticas descriptivas, visualización de distribuciones mediante histogramas y detección de valores extremos mediante *boxplots* y método IQR.
 4. **Segmentación de Clientes:** Clasificación de usuarios por nivel de consumo (`grupo_uso`: *Bajo uso*, *Uso medio*, *Alto uso*) y rango etario (`grupo_edad`: *Joven*, *Adulto*, *Adulto Mayor*).
